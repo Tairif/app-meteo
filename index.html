@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Météo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌤️ Météo</h1>
+
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Entrez une ville...">
+            <button id="search-btn">Rechercher</button>
+        </div>
+
+        <div id="weather-result" class="hidden">
+            <h2 id="city-name"></h2>
+            <p id="weather-icon" style="font-size: 4rem;"></p>
+            <p id="temperature"></p>
+            <p id="description"></p>
+            <p id="humidity"></p>
+            <p id="wind"></p>
+        </div>
+
+        <p id="error-message" class="hidden">Ville introuvable, réessayez.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
